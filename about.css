@@ -1,0 +1,135 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url("bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Merriweather", serif;
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  z-index: -1;
+}
+
+.navbars {
+  width: 100%;
+  padding: 12px 30px;
+  border-bottom: 2px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;     
+}
+
+.navbars h2 {
+  color: white;
+  font-size: 24px;
+}
+
+.navbars ul {
+  list-style: none;
+  display: flex;
+  gap: 20px; 
+}
+
+.navbars li {
+  display: inline;
+}
+
+.navbars a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.navbars a:hover {
+  background-color: darkgray;
+  border-radius: 3px;
+  padding: 4px 8px;
+}
+
+.meme {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;   
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 1100px;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 12px;
+  gap: 30px;
+  flex-wrap: wrap;
+  color: white;
+}
+
+.aboutme {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.aboutme img {
+  width: 100%;
+  height: 100%;        
+  object-fit: cover;    
+  border-radius: 15px;
+}
+
+.aboutme h2 {
+  margin-top: 15px;
+  font-size: 32px;
+}
+
+.description {
+  flex: 1.2;
+  min-width: 300px;
+  display: flex;
+  align-items: center;  
+}
+
+.description p {
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .navbars {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .navbars h2 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .navbars ul {
+    flex-direction: row;  
+    gap: 15px;
+    margin-top: 5px;
+    justify-content: center;
+  }
+
+  .navbars a {
+    font-size: 16px;
+    display: inline-block;
+  }
+}

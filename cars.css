@@ -1,0 +1,148 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url("bg1.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Merriweather", serif;
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("car1bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  z-index: -1;
+}
+
+.navbars {
+  width: 100%;
+  padding: 12px 20px;
+  border-bottom: 2px solid black;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.navbars h2 {
+  color: white;
+  font-size: 24px;
+}
+
+.navbars ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbars li {
+  margin-left: 20px;
+}
+
+.navbars a {
+  text-decoration: none;
+  padding: 5px;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.navbars a:hover {
+  background-color: darkgray;
+  border-radius: 3px;
+}
+
+.allcars {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 900px;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 12px;
+  gap: 20px;
+  flex-wrap: wrap;
+  color: white;
+}
+
+.carstitle {
+  flex: 1;
+  min-width: 250px;
+}
+
+.carstitle video {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+  display: block;
+}
+
+.carstitle h2 {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 36px;
+}
+
+.description {
+  flex: 1;
+  min-width: 280px;
+}
+
+.description p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.description b {
+    color: #999999;
+}
+
+@media (max-width: 768px) {
+  .navbars {
+    flex-direction: column;    
+    align-items: center;       
+    text-align: center;
+  }
+
+  .navbars h2 {
+    margin-bottom: 10px;       
+    text-align: center;
+  }
+
+  .navbars ul {
+    flex-direction: row;     
+    flex-wrap: wrap;         
+    justify-content: center;
+    margin-top: 5px;
+    gap: 15px;
+  }
+
+  .allcars {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .carstitle video {
+    max-width: 100%;
+  }
+
+  .carstitle h2 {
+    font-size: 22px;
+  }
+
+  .description p {
+    font-size: 16px;
+    text-align: left;
+  }
+}
